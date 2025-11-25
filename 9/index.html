@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="myApp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two-Way Binding</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body ng-controller="MainCtrl">
+    <h2>AngularJS Two-Way Data Binding</h2>
+
+    <label>Enter Text:</label>
+    <input type="text" ng-model="text">
+
+    <p>You typed: <span ng-bind="text"></span></p>
+</body>
+</html>
